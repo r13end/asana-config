@@ -1,0 +1,14 @@
+{
+	"schema": 1,
+	"version": 2,
+	"min_client": "0.4.9",
+	"updated_at": "2026-12-17T08:50:00Z",
+	"values": {
+		"match_duration_sec": 180.0,
+		"danger_height_threshold": 14,
+		"danger_reaction_cooldown_sec": 9.0,
+		"bot_difficulty_scale": 1.0,
+		"affinity_difficulty_divisor": 5.0,
+		"zone_charge_multiplier": 1.0
+	}
+}
